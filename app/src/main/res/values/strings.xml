@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Timer</string>
+
+    <string name="title_timer">Nustatykite po kiek laiko bus signalas</string>
+    <string name="title_alarm">Nustatykite laikmatį</string>
+    <string name="title_picker">Nustatykite laiką laikmačiui</string>
+
+    <string name="btn_1">1) Signalas po 5 sekundžių</string>
+    <string name="btn_2">2) Atšaukti signalą</string>
+    <string name="btn_3">3) Parodyti nustatytus signalus</string>
+    <string name="btn_4">4) Nutildyti signalą</string>
+    <string name="btn_5">5) Nustatyti laikmatį</string>
+    <string name="btn_6">6) Atšaukti laikmatį</string>
+    <string name="btn_7">7) Parodyti laikmačius</string>
+    <string name="btn_8">8) Nutildyti skambantį laikmatį</string>
+
+    <string name="timer_message">Signalas</string>
+    <string name="alarm_message">Laikmatis</string>
+
+    <string name="no_timer">Joks signalas nenustatytas</string>
+    <string name="no_alarm">Joks laikmatis nenustatytas</string>
+    <string name="timer_set">Signalas nustatytas po 5 sekundžių</string>
+    <string name="timer_silenced">Signalas nutildytas</string>
+    <string name="timer_not_ringing">Signalas dar neskamba</string>
+    <string name="alarm_set">Laikmatis nustatytas %1$s</string>
+    <string name="alarm_cancelled">Laikmatis atšauktas</string>
+    <string name="alarm_silenced">Laikmatis nutildytas</string>
+    <string name="alarm_not_ringing">Laikmatis dar neskamba</string>
+    <string name="alarm_already_ringing">Laikmatis jau skamba – naudokite 8) mygtuką</string>
+</resources>
